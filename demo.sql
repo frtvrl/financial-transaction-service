@@ -1,0 +1,1 @@
+INSERT INTO account (id, balance) VALUES (1, 10000), (2, 0) ON CONFLICT DO NOTHING;
